@@ -1,7 +1,9 @@
-![Granja Avícola](https://capsule-render.vercel.app/api?type=rect&color=2e7d32&height=110&section=header&text=Granja%20Av%C3%ADcola%20(ISW-306)&fontSize=36&fontColor=ffffff)
-![Descripción](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=80&section=footer&text=Proyecto%20web%20de%20productos%20y%20pedidos%20para%20la%20Granja%20Av%C3%ADcola.&fontSize=20&fontColor=222222)
-![Archivos principales](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=60&section=header&text=Archivos%20principales&fontSize=26&fontColor=111111)
-![index](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=45&section=footer&text=•%20index.html:%20Página%20principal&fontSize=18&fontColor=222222)
-![productos](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=45&section=footer&text=•%20productos.html:%20Catálogo%20de%20productos&fontSize=18&fontColor=222222)
-![estilos](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=45&section=footer&text=•%20estilos.css:%20Estilos%20del%20sitio&fontSize=18&fontColor=222222)
-![script](https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=45&section=footer&text=•%20script.js:%20Validación%20de%20formulario%20y%20buscador%20dinámico&fontSize=18&fontColor=222222)
+![Granja Avícola](https://capsule-render.vercel.app/api?type=rect&color=2e7d32&height=120&section=header&text=Granja%20Av%C3%ADcola%20(ISW-306)&fontSize=36&fontColor=ffffff)
+
+Proyecto web de productos y pedidos para la Granja Avícola.
+
+## Archivos principales
+- `index.html`: Página principal.
+- `productos.html`: Catálogo de productos.
+- `estilos.css`: Estilos del sitio.
+- `script.js`: Validación de formulario y buscador dinámico.
